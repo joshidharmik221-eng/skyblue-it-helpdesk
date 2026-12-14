@@ -1,4 +1,0 @@
-Logo files: public/skyblue-logo.webp and public/skyblue-logo.png
-Header/favicon/manifest paths are set consistently.
-Upload the CONTENTS of this folder to the GitHub repository root (not the folder itself).
-See README.md for Vercel setup.
