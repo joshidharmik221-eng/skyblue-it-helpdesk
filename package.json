@@ -1,0 +1,9 @@
+{
+  "name": "skyblue-it-helpdesk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SKY BLUE IT Helpdesk Management System",
+  "scripts": {"dev": "vercel dev", "start": "vercel dev"},
+  "dependencies": {"googleapis": "^144.0.0"},
+  "devDependencies": {"vercel": "^39.2.0"}
+}

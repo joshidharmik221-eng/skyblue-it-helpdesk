@@ -1,0 +1,21 @@
+{
+  "name": "SKY BLUE IT Helpdesk",
+  "short_name": "SKY BLUE",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#0866e9",
+  "icons": [
+    {
+      "src": "/skyblue-logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/skyblue-logo.webp",
+      "sizes": "any",
+      "type": "image/webp"
+    }
+  ]
+}

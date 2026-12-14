@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0866e9" />
+  <meta name="description" content="SKY BLUE IT Helpdesk employee support portal" />
+  <title>SKY BLUE | IT Helpdesk</title>
+<link rel="icon" type="image/png" href="/skyblue-logo.png" sizes="any" />
+  <link rel="icon" type="image/webp" href="/skyblue-logo.webp" />
+<link rel="apple-touch-icon" href="/skyblue-logo.png" />        
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="SKY BLUE home">
+<img src="/skyblue-logo.webp" alt="SKY BLUE logo" />
+      <span><strong>IT Helpdesk Management System</strong><small>Employee Support Portal</small></span>
+    </a>
+    <button class="nav-admin" id="adminTab" type="button">Admin / IT Team</button>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <div><p class="eyebrow">SKY BLUE <span>•</span> IT SUPPORT</p><h1 id="pageTitle">How can we help you today?</h1><p class="sub" id="pageSub">Submit an IT issue and our support team will get back to you.</p></div>
+      <div class="secure"><i></i> Support portal</div>
+    </section>
+
+    <section class="panel" id="employeePanel">
+      <div class="panel-head"><div><h2>Create a Support Ticket</h2><p>Fields marked with * are required.</p></div><span class="head-icon">＋</span></div>
+      <form id="ticketForm">
+        <div class="form-grid">
+          <label>Employee Name *<input name="employeeName" placeholder="Enter your full name" maxlength="120" required /></label>
+          <label>Employee Department *<input name="department" placeholder="e.g. Sales, HR, Accounts" maxlength="100" required /></label>
+          <label>Location / Branch *<input name="location" placeholder="e.g. Ahmedabad Office" maxlength="120" required /></label>
+          <label>Problem Category *<select name="category" required><option value="">Select a category</option><option>Hardware</option><option>Software</option><option>Network / Internet</option><option>Email / Outlook</option><option>Printer / Scanner</option><option>Access / Login</option><option>ERP / Business Application</option><option>Other</option></select></label>
+          <label>Priority *<select name="priority" required><option value="">Select priority</option><option>Low</option><option>Medium</option><option>High</option><option>Critical</option></select></label>
+          <label class="full">Problem Description *<textarea name="description" rows="5" placeholder="Describe the issue, when it started, and any error message." maxlength="5000" required></textarea></label>
+        </div>
+        <button class="primary full-btn" id="submitBtn" type="submit">Submit Ticket <span>→</span></button>
+        <div class="notice" id="formNotice" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="panel hidden" id="adminPanel">
+      <div class="panel-head"><div><h2>Admin / IT Team Dashboard</h2><p>Review and update employee support tickets.</p></div><span class="head-icon">▦</span></div>
+      <div id="loginBox" class="login-box"><label>Admin Password<input id="adminPassword" type="password" placeholder="Enter admin password" autocomplete="current-password" /></label><button class="primary" id="loginBtn" type="button">Sign in</button><div class="notice" id="loginNotice" role="status"></div></div>
+      <div id="dashboard" class="hidden">
+        <div class="stats"><div><span>Total tickets</span><b id="totalCount">0</b></div><div><span>Open</span><b id="openCount">0</b></div><div><span>In progress</span><b id="progressCount">0</b></div><div><span>Resolved</span><b id="resolvedCount">0</b></div></div>
+        <div class="toolbar"><input id="searchTickets" placeholder="Search tickets, employee, department…" aria-label="Search tickets" /><button class="outline" id="refreshBtn" type="button">Refresh ↻</button><button class="outline" id="logoutBtn" type="button">Sign out</button></div>
+        <div id="ticketList" class="ticket-list"></div>
+      </div>
+    </section>
+
+    <footer>© <span id="year"></span> SKY BLUE • IT Helpdesk <span>Reliable support. Better work.</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
