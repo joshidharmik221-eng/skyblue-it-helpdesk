@@ -1,0 +1,4 @@
+Logo files: skyblue-logo.png (root) and public/skyblue-logo.png
+Header/favicon/manifest path: /skyblue-logo.png
+Upload the CONTENTS of this folder to the GitHub repository root.
+See README.md for Vercel, Google Sheets, Admin PIN, and Resend email setup.
